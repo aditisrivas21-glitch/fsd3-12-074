@@ -16,3 +16,15 @@ steps i did for frontend folder:-
  4. component can be called as html tags 
  eg <App/>,<Book/>,<User/>,<Product/>,<ProductList/>
  5. must be closed during rendering
+
+
+ # useState()
+
+ it is a function of react package that will manage page state (state means update on page(html)of anything like buttonclick validationerror,variable value change it returns two things )
+ 1. A variable
+ 2. A function 
+
+
+ # UseEffect 
+
+ it is a function in react package that will automatically execute some course after page loads it also contains a dependency array that will tell how many times useeffect will execute, if it is blank then it execute only once.
